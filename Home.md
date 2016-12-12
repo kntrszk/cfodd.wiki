@@ -1,0 +1,21 @@
+Welcome to the cfodd wiki!
+
+# **Description**
+
+This is a model diagnostic metric that evaluates warm rain formation microphysical processes against satellite observations. The methodology combines satellite cloud observables (e.g. radar reflectivity, cloud optical depth and cloud-top effective particle radius) to construct a particular statistics that "fingerprint" signatures of the warm rain formation process in the form of a contoured frequency diagram of radar reflectivity by in-cloud optical depth. The statistics are typically classified according to different ranges of the cloud-top particle size to depict how vertical microphysical structures tend to transition from non-precipitating clouds to precipitating clouds as a fairly monotonic function of the cloud-top particle size. The corresponding statistics are constructed from output of a given model for comparisons with the satellite-based statistics to expose how the model realistically represents the warm rain formation process in a statistical sense. The methodology is applicable to either of global climate models and cloud-resolving models.
+
+# **Sample results**
+
+Shown below is a sample result that compares the statistics obtained with the methodology described above from joint CloudSat and MODIS satellite observations and GFDL CM3 model output. It is found that the model produces too much rain even when the cloud-top particle size (re) is small (5-10micron), in contrast to satellite-based statistics that depicts a dominance of non-precipitating profiles for re=5-10micron and transitions into precipitating profiles with increasing the particle size. This comparison exposes a fundamental model bias in representing the warm rain formation process. The model diagnostics were extended to multi-model comparisons that identified a common bias of "too frequent rain" among CMIP5 global climate models (Suzuki et al. 2015) as well as in major cloud-resolving models (RAMS and NICAM; Suzuki et al. 2011). 
+
+# **References**
+
+Suzuki, K., G. Stephens, A. Bodas-Salcedo, M. Wang, J.-C. Golaz, T. Yokohata, and T. Koshiro, 2015: Evaluation of the warm rain formation process in global models with satellite observations. _J. Atmos. Sci_., **72**, 3996-4014, doi:10.1175/JAS-D-14-0251.1.
+
+Suzuki, K., J.-C. Golaz, and G. L. Stephens, 2013: Evaluating cloud tuning in a climate model with satellite observations. _Geophys. Res. Lett._, **40**, 4464-4468, doi:10.1002/grl.50874.
+
+Suzuki, K., G. L. Stephens, S. C. van den Heever, and T. Y. Nakajima, 2011: Diagnosis of the warm rain process in cloud-resolving models using joint CloudSat and MODIS observations. _J. Atmos. Sci._, **68**, 484-503.
+
+Suzuki, K., T. Y. Nakajima, and G. L. Stephens, 2010: Particle growth and drop collection efficiency of warm clouds as inferred from joint CloudSat and MODIS observations. _J. Atmos. Sci._, **67**, 3019-3032.
+
+Nakajima, T. Y., K. Suzuki, and G. L. Stephens, 2010: Droplet growth in warm water clouds observed by the A-Train. Part II: A multi-sensor view. _J. Atmos. Sci._, **67**, 1897-1907.
