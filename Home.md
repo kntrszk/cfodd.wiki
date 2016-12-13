@@ -11,6 +11,10 @@ Shown below is a sample result that compares the statistics obtained with the me
 ![](https://github.com/kntrszk/cfodd/blob/master/images/cfodd_sat_gfdl.png)
 Fig: Sample statistics for the CFODD metrics obtained from A-Train satellite observations (upper) and GFDL-CM3 model output (lower). The statistics are classified according to the cloud-top particle size (left to right). The color contour represents occurrence frequency of the radar reflectivity (abscissa) normalized at each cloud optical depth (ordinate). 
 
+# **Usage**
+
+Fortran 90 codes for constructing the metric are available at the directory "code/fortran" in this repository. There are two codes: one for satellite-based statistics and the other for model-based statistics using GFDL-CM3 sample output. The satellite and model data required to run the codes are available upon request to Kentaroh Suzuki at ksuzuki@aori.u-tokyo.ac.jp. The data will be shared through Google Drive, to which the user will be given a permission to access. The sample results obtained from the code and data comparing the satellite-based and model-derived statistics are included in the directory "images".
+
 # **References**
 
 Suzuki, K., G. Stephens, A. Bodas-Salcedo, M. Wang, J.-C. Golaz, T. Yokohata, and T. Koshiro, 2015: Evaluation of the warm rain formation process in global models with satellite observations. _J. Atmos. Sci_., **72**, 3996-4014, doi:10.1175/JAS-D-14-0251.1.
