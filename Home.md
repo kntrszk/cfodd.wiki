@@ -17,12 +17,12 @@ Fortran 90 codes for constructing the metric are available at the directory "cod
 
 # **References**
 
-Suzuki, K., G. Stephens, A. Bodas-Salcedo, M. Wang, J.-C. Golaz, T. Yokohata, and T. Koshiro, 2015: Evaluation of the warm rain formation process in global models with satellite observations. _J. Atmos. Sci_., **72**, 3996-4014, doi:10.1175/JAS-D-14-0251.1.
+[Suzuki, K., G. Stephens, A. Bodas-Salcedo, M. Wang, J.-C. Golaz, T. Yokohata, and T. Koshiro, 2015](http://journals.ametsoc.org/doi/abs/10.1175/JAS-D-14-0265.1): Evaluation of the warm rain formation process in global models with satellite observations. _J. Atmos. Sci_., **72**, 3996-4014, doi:10.1175/JAS-D-14-0251.1.
 
-Suzuki, K., J.-C. Golaz, and G. L. Stephens, 2013: Evaluating cloud tuning in a climate model with satellite observations. _Geophys. Res. Lett._, **40**, 4464-4468, doi:10.1002/grl.50874.
+[Suzuki, K., J.-C. Golaz, and G. L. Stephens, 2013](http://onlinelibrary.wiley.com/doi/10.1002/grl.50874/abstract): Evaluating cloud tuning in a climate model with satellite observations. _Geophys. Res. Lett._, **40**, 4464-4468, doi:10.1002/grl.50874.
 
-Suzuki, K., G. L. Stephens, S. C. van den Heever, and T. Y. Nakajima, 2011: Diagnosis of the warm rain process in cloud-resolving models using joint CloudSat and MODIS observations. _J. Atmos. Sci._, **68**, 484-503.
+[Suzuki, K., G. L. Stephens, S. C. van den Heever, and T. Y. Nakajima, 2011](http://journals.ametsoc.org/doi/abs/10.1175/JAS-D-10-05026.1): Diagnosis of the warm rain process in cloud-resolving models using joint CloudSat and MODIS observations. _J. Atmos. Sci._, **68**, 484-503.
 
-Suzuki, K., T. Y. Nakajima, and G. L. Stephens, 2010: Particle growth and drop collection efficiency of warm clouds as inferred from joint CloudSat and MODIS observations. _J. Atmos. Sci._, **67**, 3019-3032.
+[Suzuki, K., T. Y. Nakajima, and G. L. Stephens, 2010](http://journals.ametsoc.org/doi/abs/10.1175/2010JAS3463.1): Particle growth and drop collection efficiency of warm clouds as inferred from joint CloudSat and MODIS observations. _J. Atmos. Sci._, **67**, 3019-3032.
 
-Nakajima, T. Y., K. Suzuki, and G. L. Stephens, 2010: Droplet growth in warm water clouds observed by the A-Train. Part II: A multi-sensor view. _J. Atmos. Sci._, **67**, 1897-1907.
+[Nakajima, T. Y., K. Suzuki, and G. L. Stephens, 2010](http://journals.ametsoc.org/doi/abs/10.1175/2010JAS3276.1): Droplet growth in warm water clouds observed by the A-Train. Part II: A multi-sensor view. _J. Atmos. Sci._, **67**, 1897-1907.
