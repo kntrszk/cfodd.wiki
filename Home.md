@@ -17,7 +17,7 @@ Fortran 90 codes for constructing the metric are available at the directory "cod
 
 # **References**
 
-[Suzuki, K., G. Stephens, A. Bodas-Salcedo, M. Wang, J.-C. Golaz, T. Yokohata, and T. Koshiro, 2015](http://journals.ametsoc.org/doi/abs/10.1175/JAS-D-14-0265.1): Evaluation of the warm rain formation process in global models with satellite observations. _J. Atmos. Sci_., **72**, 3996-4014, doi:10.1175/JAS-D-14-0251.1.
+[Suzuki, K., G. Stephens, A. Bodas-Salcedo, M. Wang, J.-C. Golaz, T. Yokohata, and T. Koshiro, 2015](http://journals.ametsoc.org/doi/abs/10.1175/JAS-D-14-0265.1): Evaluation of the warm rain formation process in global models with satellite observations. _J. Atmos. Sci_., **72**, 3996-4014, doi:10.1175/JAS-D-14-0265.1.
 
 [Suzuki, K., J.-C. Golaz, and G. L. Stephens, 2013](http://onlinelibrary.wiley.com/doi/10.1002/grl.50874/abstract): Evaluating cloud tuning in a climate model with satellite observations. _Geophys. Res. Lett._, **40**, 4464-4468, doi:10.1002/grl.50874.
 
