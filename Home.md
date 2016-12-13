@@ -8,6 +8,9 @@ This is a model diagnostic metric that evaluates warm rain formation microphysic
 
 Shown below is a sample result that compares the statistics obtained with the methodology described above from joint CloudSat and MODIS satellite observations and GFDL CM3 model output. It is found that the model produces too much rain even when the cloud-top particle size (re) is small (5-10micron), in contrast to satellite-based statistics that depicts a dominance of non-precipitating profiles for re=5-10micron and transitions into precipitating profiles with increasing the particle size. This comparison exposes a fundamental model bias in representing the warm rain formation process. The model diagnostics were extended to multi-model comparisons that identified a common bias of "too frequent rain" among CMIP5 global climate models (Suzuki et al. 2015) as well as in cloud-resolving models (RAMS and NICAM; Suzuki et al. 2011). 
 
+![](https://github.com/kntrszk/cfodd/blob/master/images/cfodd_sat_gfdl.png)
+Fig: Sample statistics for the CFODD metrics obtained from A-Train satellite observations (upper) and GFDL-CM3 model output (lower). The statistics are classified according to the cloud-top particle size (left to right). The color contour represents occurrence frequency of the radar reflectivity (abscissa) normalized at each cloud optical depth (ordinate). 
+
 # **References**
 
 Suzuki, K., G. Stephens, A. Bodas-Salcedo, M. Wang, J.-C. Golaz, T. Yokohata, and T. Koshiro, 2015: Evaluation of the warm rain formation process in global models with satellite observations. _J. Atmos. Sci_., **72**, 3996-4014, doi:10.1175/JAS-D-14-0251.1.
